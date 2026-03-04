@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "HoYoverse Region Checker",
+  "version": "1.0",
+  "description": "Otomatis menampilkan negara asal (region) pembuatan akun HoYoverse.",
+  "content_scripts": [
+    {
+      "matches": ["*://account.hoyoverse.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
